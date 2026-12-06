@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NISHESH CAFE</title>
+    <style>
+        table {
+            border-collapse: collapse;
+            width: 300px;
+        }
+
+        th,
+        td {
+            padding: 8px 20px;
+
+        }
+
+        th {
+            border-bottom: 2px solid black
+        }
+
+        #tittleId {
+            text-align: center;
+        }
+
+        body {
+            background: #c0a871;
+            color: #3E2723;
+        }
+
+        H1 {
+            color: #6f4e37;
+        }
+
+        h3 {
+            color: #8b4513;
+        }
+
+        td {
+            color: #4e342e;
+        }
+
+        th {
+            color: #6D4C41;
+        }
+
+        input[type="checkbox"] {
+            margin-right: 8px;
+        }
+
+        button {
+            background-color: #6f4e37;
+            color: white;
+            padding: 10px 25px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+    </style>
+    <script>
+        function OrderPlace() {
+            alert("order submited successfully ☕");
+        }
+        function OrderPlace() {
+            let items = document.querySelectorAll('input[type="checkbox"]:checked');
+
+            if (items.length == 0) {
+                alert("please select at least one item:");
+                return;
+            }
+            let orderList = " your Order:\n\n";
+            items.forEach(function (items, index) {
+                orderList += (index + 1) + "." + item.value + "\n";
+
+            });
+            alert(orderList);
+
+        }
+
+
+
+    </script>
+</head>
+
+<body id="bodyid">
+    <div id="tittleId">
+        <h1 id="nisheshId">NISHESH CAFE</h1>
+        <h3 id="smileId">make it, smile 😊</h3>
+    </div>
+    <div id="teaBoxId">
+        <h3 id="TeaId">Tea and cofee</h3>
+        <table>
+            <tr>
+                <td>name</td>
+                <td>Prise</td>
+                <td>choose here</td>
+            </tr>
+            <tr>
+
+                <td>Tea </td>
+                <td> 20$</td>
+                <td><input type="checkbox" name="item" value="Tea"></td>
+
+
+            </tr>
+            <tr>
+                <td> Cold cofee</td>
+                <td> 50$</td>
+                <td><input type="checkbox" name="item" value="cold cofee"></td>
+
+            </tr>
+            <tr>
+                <td>hot cofee</td>
+                <td>60$</td>
+                <td><input type="checkbox" name="item" value="hot cofee"></td>
+
+            </tr>
+        </table>
+    </div>
+    <div>
+        <h3 id="snaksId">Snaks</h3>
+        <table>
+            <tr>
+                <td>name</td>
+                <td>prise</td>
+                <td>choose here</td>
+
+
+            </tr>
+            <tr>
+                <td>Samosha</td>
+                <td>20$</td>
+                <td><input type="checkbox" name="item" value="Samosha"></td>
+
+            </tr>
+            <tr>
+                <td>Snaks</td>
+                <td>40$</td>
+                <td><input type="checkbox" name="item" value="snacks"></td>
+
+            </tr>
+        </table>
+    </div>
+    <div>
+        <h3 id="coldDrinkId">Cold drink</h3>
+        <table>
+            <tr>
+                <td>name</td>
+                <td>prise</td>
+                <td>choose here</td>
+
+            </tr>
+            <tr>
+                <td>pepsi</td>
+                <td>25$</td>
+                <td><input type="checkbox" name="item" value="pepsi"></td>
+
+            </tr>
+            <tr>
+                <td>lemon juice</td>
+                <td>10$</td>
+                <td><input type="checkbox" name="item" value="lemon juice"></td>
+
+            </tr>
+        </table>
+    </div>
+    <div>
+        <button type="submit" target="_self" style="text-align: center;" onclick="OrderPlace()">Submit Order</button>
+    </div>
+</body>
+
+</html>
